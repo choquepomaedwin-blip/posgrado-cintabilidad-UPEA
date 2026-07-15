@@ -1,0 +1,7 @@
+<?php
+include 'config.php';
+$id = $_GET['id'];
+$conn->query("DELETE FROM grupos_whatsapp WHERE id=$id");
+header("Location: admin_grupos.php");
+exit();
+?>
